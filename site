@@ -1,0 +1,222 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #244C2A;
+    background: #F5F2ED;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+.logo {
+    width: 120px;
+}
+
+nav {
+    background: #244C2A;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1523348837708-15d4a09ccb06?auto=format&fit=crop&w=1400&q=60') center/cover;
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.btn {
+    background: #3A6E3A;
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+section {
+    padding: 40px 20px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1;
+    min-width: 220px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #D7EED7;
+}
+
+.galerie {
+    display: flex;
+    gap: 15px;
+}
+
+.photo {
+    flex: 1;
+    height: 150px;
+    background: #ccc;
+    border-radius: 8px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+button {
+    background: #244C2A;
+    padding: 12px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #244C2A;
+    color: white;
+    margin-top: 40px;
+}
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sud’O Vert Paysage – Entretien d'espaces verts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="Logo Sud'O Vert Paysage" class="logo">
+    <h1>Sud’O Vert Paysage</h1>
+    <p>Entretien – Tonte – Haies – Débroussaillage</p>
+</header>
+
+<nav>
+    <a href="#prestations">Prestations</a>
+    <a href="#tarifs">Tarifs</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="accueil" class="hero">
+    <h2>Votre spécialiste des espaces verts</h2>
+    <p>Entretien complet et soigné de vos jardins, haies et terrains.</p>
+    <a href="#contact" class="btn">Demander un devis</a>
+</section>
+
+<section id="prestations">
+    <h2>🌿 Prestations</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Tonte</h3>
+            <p>Entretien complet de votre pelouse, petits et grands terrains.</p>
+        </div>
+
+        <div class="card">
+            <h3>Taille de haies</h3>
+            <p>Haies standards, hautes ou denses. Découpe nette et propre.</p>
+        </div>
+
+        <div class="card">
+            <h3>Débroussaillage</h3>
+            <p>Herbes hautes, friches, ronces – remise au propre.</p>
+        </div>
+
+        <div class="card">
+            <h3>Évacuation déchets verts</h3>
+            <p>Évacuation à la déchetterie professionnelle.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="tarifs">
+    <h2>💶 Tarifs</h2>
+
+    <table>
+        <tr><th>Prestation</th><th>Tarif</th></tr>
+        <tr><td>Tonte pelouse</td><td>0,07 à 0,14 €/m²</td></tr>
+        <tr><td>Taille de haies</td><td>12 à 25 €/ml</td></tr>
+        <tr><td>Débroussaillage</td><td>0,15 à 0,30 €/m²</td></tr>
+        <tr><td>Scarification</td><td>0,20 à 0,30 €/m²</td></tr>
+        <tr><td>Désherbage</td><td>0,12 à 0,20 €/m²</td></tr>
+        <tr><td>Évacuation déchets verts</td><td>10 à 80 €</td></tr>
+    </table>
+</section>
+
+<section id="galerie">
+    <h2>📸 Galerie</h2>
+    <p>(Tu pourras ajouter tes photos ici)</p>
+    <div class="galerie">
+        <div class="photo"></div>
+        <div class="photo"></div>
+        <div class="photo"></div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>📞 Contact</h2>
+
+    <p><strong>Téléphone :</strong> À compléter</p>
+    <p><strong>Email :</strong> À compléter</p>
+    <p><strong>Zone d’intervention :</strong> À compléter</p>
+
+    <h3>Formulaire de devis</h3>
+    <form>
+        <input type="text" placeholder="Votre nom" required>
+        <input type="email" placeholder="Votre email" required>
+        <textarea placeholder="Votre demande"></textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+
+</section>
+
+<footer>
+    <p>© 2025 Sud’O Vert Paysage – Micro-entreprise</p>
+</footer>
+
+</body>
+</html>
